@@ -1,4 +1,4 @@
-# bug-free-chainsaw
+# RDPassSpray
 
 [![Downloads](https://img.shields.io/npm/dm/bug-free-chainsaw.svg)](https://www.npmjs.com/package/bug-free-chainsaw) [![Version](https://img.shields.io/npm/v/bug-free-chainsaw.svg)](https://www.npmjs.com/package/bug-free-chainsaw) [![Gzip Size](https://img.shields.io/bundlephobia/minzip/bug-free-chainsaw.svg)](https://unpkg.com/bug-free-chainsaw/dist/viewer.common.js)
 
