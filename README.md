@@ -1,10 +1,10 @@
-# Viewer.js
+# bug-free-chainsaw
 
-[![Downloads](https://img.shields.io/npm/dm/viewerjs.svg)](https://www.npmjs.com/package/viewerjs) [![Version](https://img.shields.io/npm/v/viewerjs.svg)](https://www.npmjs.com/package/viewerjs) [![Gzip Size](https://img.shields.io/bundlephobia/minzip/viewerjs.svg)](https://unpkg.com/viewerjs/dist/viewer.common.js)
+[![Downloads](https://img.shields.io/npm/dm/bug-free-chainsaw.svg)](https://www.npmjs.com/package/bug-free-chainsaw) [![Version](https://img.shields.io/npm/v/bug-free-chainsaw.svg)](https://www.npmjs.com/package/bug-free-chainsaw) [![Gzip Size](https://img.shields.io/bundlephobia/minzip/bug-free-chainsaw.svg)](https://unpkg.com/bug-free-chainsaw/dist/viewer.common.js)
 
 > JavaScript image viewer.
 
-- [Website](https://fengyuanchen.github.io/viewerjs)
+- [Website](https://fengyuanchen.github.io/bug-free-chainsaw)
 - [jquery-viewer](https://github.com/fengyuanchen/jquery-viewer) - A jQuery plugin wrapper for Viewer.js.
 
 ## Table of contents
@@ -53,7 +53,7 @@ dist/
 ### Installation
 
 ```shell
-npm install viewerjs
+npm install bug-free-chainsaw
 ```
 
 In browser:
@@ -63,7 +63,7 @@ In browser:
 <script src="/path/to/viewer.js"></script>
 ```
 
-The [cdnjs](https://github.com/cdnjs/cdnjs) provides CDN support for Viewer.js's CSS and JavaScript. You can find the links [here](https://cdnjs.com/libraries/viewerjs).
+The [cdnjs](https://github.com/cdnjs/cdnjs) provides CDN support for Viewer.js's CSS and JavaScript. You can find the links [here](https://cdnjs.com/libraries/bug-free-chainsaw).
 
 ### Usage
 
@@ -100,8 +100,8 @@ new Viewer(element[, options])
 
 ```js
 // You should import the CSS file.
-// import 'viewerjs/dist/viewer.css';
-import Viewer from 'viewerjs';
+// import 'bug-free-chainsaw/dist/viewer.css';
+import Viewer from 'bug-free-chainsaw';
 
 // View an image.
 const viewer = new Viewer(document.getElementById('image'), {
